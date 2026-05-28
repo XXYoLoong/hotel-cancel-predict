@@ -13,7 +13,7 @@
 
 ```bash
 # 1. 克隆仓库
-git clone https://github.com/你的用户名/hotel-cancel-predict.git
+git clone https://github.com/XXYoLoong/hotel-cancel-predict.git
 cd hotel-cancel-predict
 
 # 2. 安装依赖
@@ -249,7 +249,7 @@ git init
 git add .
 git commit -m "feat: hotel booking cancellation prediction pipeline"
 git branch -M main
-git remote add origin https://github.com/你的用户名/hotel-cancel-predict.git
+git remote add origin https://github.com/XXYoLoong/hotel-cancel-predict.git
 git push -u origin main
 ```
 
