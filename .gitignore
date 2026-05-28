@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# 数据（体积大，运行后自动下载或从 Kaggle 获取）
+data/raw/hotel_bookings.csv
+data/processed/*.csv
+
+# 训练产物（运行 run_all.py 后生成）
+outputs/models/*.pkl
+成果汇总/
+
+# IDE / 系统
+.idea/
+.vscode/
+*.swp
+Thumbs.db
+Desktop.ini
+
+# Kaggle 凭证（切勿上传）
+.kaggle/

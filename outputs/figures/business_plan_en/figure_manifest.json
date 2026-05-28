@@ -1,0 +1,36 @@
+{
+  "figure_dir": "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en",
+  "metrics": {
+    "baseline_model": {
+      "model_name": "LogisticRegression",
+      "accuracy": 0.8139,
+      "precision": 0.7292,
+      "recall": 0.7921,
+      "f1": 0.7594,
+      "auc": 0.9016
+    },
+    "main_model": {
+      "model_name": "LightGBMClassifier",
+      "accuracy": 0.8725,
+      "precision": 0.7997,
+      "recall": 0.8754,
+      "f1": 0.8358,
+      "auc": 0.9523
+    }
+  },
+  "figures": [
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\01_label_distribution_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\02_hotel_type_cancel_rate_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\03_lead_time_distribution_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\04_month_cancel_rate_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\05_correlation_heatmap_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\06_market_segment_cancel_rate_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\07_confusion_matrix_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\08_roc_curve_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\09_precision_recall_curve_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\10_feature_importance_en.png",
+    "E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\outputs\\figures\\business_plan_en\\11_model_metrics_comparison_en.png"
+  ],
+  "test_samples": 35763,
+  "cancel_rate": 0.3708
+}

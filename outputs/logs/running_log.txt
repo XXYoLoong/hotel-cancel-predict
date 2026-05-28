@@ -1,0 +1,214 @@
+[2026-05-26 01:50:37] 项目启动：酒店订单取消预测模型
+[2026-05-26 01:50:37] 开始从 Kaggle 下载数据集：jessemostipak/hotel-booking-demand
+[2026-05-26 01:50:37] 未找到 Kaggle 凭证 (C:\Users\Ni\.kaggle\kaggle.json)，使用 GitHub 公开镜像下载
+[2026-05-26 01:50:37] 尝试备用下载：https://raw.githubusercontent.com/aaqibqadeer/Hotel-booking-demand/master/hotel_bookings.csv
+[2026-05-26 01:53:23] 备用源失败：<urlopen error retrieval incomplete: got only 1458176 out of 16616819 bytes>
+[2026-05-26 01:53:23] 尝试备用下载：https://raw.githubusercontent.com/YashSharma082003/Exploratory-Data-Analysis-of-Hotel-Booking-Dataset/main/hotel_bookings.csv
+[2026-05-26 01:54:07] 备用源失败：<urlopen error retrieval incomplete: got only 4719232 out of 16855599 bytes>
+[2026-05-26 01:54:07] 运行失败：所有下载源均失败，最后错误：<urlopen error retrieval incomplete: got only 4719232 out of 16855599 bytes>
+[2026-05-26 02:07:45] 项目启动：酒店订单取消预测模型
+[2026-05-26 02:07:45] 数据文件已存在，跳过下载：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-26 02:07:45] 现有数据规模：119390 行，32 列
+[2026-05-26 02:07:45] 数据检查：119390 行，32 列
+[2026-05-26 02:07:45] 缺失值报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\missing_value_report.csv
+[2026-05-26 02:07:45] 目标字段：is_canceled，分布：{0: 75166, 1: 44224}
+[2026-05-26 02:07:45] 数据概况报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\data_profile_report.csv
+[2026-05-26 02:07:46] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-26 02:07:46] 原始数据规模：119390 行，32 列
+[2026-05-26 02:07:46] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-26 02:07:46] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-26 02:07:46] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-26 02:07:46] 训练集：83447 条，测试集：35763 条
+[2026-05-26 02:07:46] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-26 02:07:46] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-26 02:07:47] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-26 02:07:48] EDA 图表 01-06 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-26 02:07:48] 图表保存路径：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-26 02:07:48] 开始训练基准模型：LogisticRegression
+[2026-05-26 02:07:49] LogisticRegression 训练完成
+[2026-05-26 02:07:49] 开始训练主模型：LightGBMClassifier
+[2026-05-26 02:07:52] LightGBMClassifier 训练完成
+[2026-05-26 02:07:52] 主模型已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\hotel_cancel_model.pkl
+[2026-05-26 02:07:52] 模型信息已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\model_info.json
+[2026-05-26 02:07:52] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-26 02:07:52] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-26 02:07:52] 分类报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\classification_report.txt
+[2026-05-26 02:07:52] 评估图表 07-10 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-26 02:07:52] 基准模型 LogisticRegression：Accuracy=0.8139, AUC=0.9016
+[2026-05-26 02:07:52] 项目总结报告已生成
+[2026-05-26 02:07:52] 单条预测演示：
+预测结果：该订单存在取消风险 | 取消概率：0.9160 | 风险等级：高风险 | 建议措施：建议人工电话回访，并结合房源情况进行超售管控。
+[2026-05-26 02:07:52] 项目全流程执行完成
+[2026-05-27 16:41:25] 项目启动：酒店订单取消预测模型
+[2026-05-27 16:41:25] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-27 16:41:25] 原始数据规模：119390 行，32 列
+[2026-05-27 16:41:25] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-27 16:41:25] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-27 16:41:25] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-27 16:41:25] 训练集：83447 条，测试集：35763 条
+[2026-05-27 16:41:26] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-27 16:41:26] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-27 16:41:27] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-27 16:41:27] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-27 16:41:27] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-27 16:41:27] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-27 16:41:27] 开始训练基准模型：LogisticRegression
+[2026-05-27 16:41:28] LogisticRegression 训练完成
+[2026-05-27 16:41:28] 开始训练主模型：LightGBMClassifier
+[2026-05-27 16:41:31] LightGBMClassifier 训练完成
+[2026-05-27 16:41:31] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-27 16:41:31] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-28 23:00:04] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:00:04] 数据文件已存在，跳过下载：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:00:04] 现有数据规模：119390 行，32 列
+[2026-05-28 23:00:05] 数据检查：119390 行，32 列
+[2026-05-28 23:00:05] 缺失值报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\missing_value_report.csv
+[2026-05-28 23:00:05] 目标字段：is_canceled，分布：{0: 75166, 1: 44224}
+[2026-05-28 23:00:05] 数据概况报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\data_profile_report.csv
+[2026-05-28 23:00:05] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:00:05] 原始数据规模：119390 行，32 列
+[2026-05-28 23:00:05] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-28 23:00:05] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-28 23:00:05] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-28 23:00:05] 训练集：83447 条，测试集：35763 条
+[2026-05-28 23:00:06] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-28 23:00:06] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-28 23:00:06] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-28 23:00:07] EDA 图表 01-06 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:00:07] 图表保存路径：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:00:07] 开始训练基准模型：LogisticRegression
+[2026-05-28 23:00:08] LogisticRegression 训练完成
+[2026-05-28 23:00:08] 开始训练主模型：LightGBMClassifier
+[2026-05-28 23:00:12] LightGBMClassifier 训练完成
+[2026-05-28 23:00:12] 主模型已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\hotel_cancel_model.pkl
+[2026-05-28 23:00:12] 模型信息已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\model_info.json
+[2026-05-28 23:00:12] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-28 23:00:12] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-28 23:00:12] 分类报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\classification_report.txt
+[2026-05-28 23:00:12] 评估图表 07-10 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:00:12] 基准模型 LogisticRegression：Accuracy=0.8139, AUC=0.9016
+[2026-05-28 23:00:12] 项目总结报告已生成
+[2026-05-28 23:00:12] 单条预测演示：
+预测结果：该订单存在取消风险 | 取消概率：0.9160 | 风险等级：高风险 | 建议措施：建议人工电话回访，并结合房源情况进行超售管控。
+[2026-05-28 23:00:12] 项目全流程执行完成
+[2026-05-28 23:06:04] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:06:04] 成果汇总已同步至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\成果汇总（共 16 个文件，扁平存放）
+[2026-05-28 23:06:25] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:06:25] 数据文件已存在，跳过下载：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:06:25] 现有数据规模：119390 行，32 列
+[2026-05-28 23:06:25] 数据检查：119390 行，32 列
+[2026-05-28 23:06:25] 缺失值报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\missing_value_report.csv
+[2026-05-28 23:06:25] 目标字段：is_canceled，分布：{0: 75166, 1: 44224}
+[2026-05-28 23:06:26] 数据概况报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\data_profile_report.csv
+[2026-05-28 23:06:26] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:06:26] 原始数据规模：119390 行，32 列
+[2026-05-28 23:06:26] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-28 23:06:26] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-28 23:06:26] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-28 23:06:26] 训练集：83447 条，测试集：35763 条
+[2026-05-28 23:06:27] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-28 23:06:27] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-28 23:06:27] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-28 23:06:28] EDA 图表 01-06 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:06:28] 图表保存路径：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:06:28] 开始训练基准模型：LogisticRegression
+[2026-05-28 23:06:30] LogisticRegression 训练完成
+[2026-05-28 23:06:30] 开始训练主模型：LightGBMClassifier
+[2026-05-28 23:06:33] LightGBMClassifier 训练完成
+[2026-05-28 23:06:33] 主模型已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\hotel_cancel_model.pkl
+[2026-05-28 23:06:33] 模型信息已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\model_info.json
+[2026-05-28 23:06:33] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-28 23:06:33] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-28 23:06:33] 分类报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\classification_report.txt
+[2026-05-28 23:06:34] 评估图表 07-10 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:06:34] 基准模型 LogisticRegression：Accuracy=0.8139, AUC=0.9016
+[2026-05-28 23:06:34] 项目总结报告已生成
+[2026-05-28 23:06:34] 成果汇总已同步至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\成果汇总（共 16 个文件，扁平存放）
+[2026-05-28 23:06:34] 单条预测演示：
+预测结果：该订单存在取消风险 | 取消概率：0.9160 | 风险等级：高风险 | 建议措施：建议人工电话回访，并结合房源情况进行超售管控。
+[2026-05-28 23:06:34] 项目全流程执行完成
+[2026-05-28 23:15:21] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:15:21] 商业计划书已生成：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.md
+[2026-05-28 23:15:22] 商业计划书 Word 已导出：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:15:35] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:15:41] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:15:42] 商业计划书已生成：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.md
+[2026-05-28 23:15:42] 商业计划书 Word 已导出：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:21:48] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:21:48] 数据文件已存在，跳过下载：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:21:48] 现有数据规模：119390 行，32 列
+[2026-05-28 23:21:49] 数据检查：119390 行，32 列
+[2026-05-28 23:21:49] 缺失值报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\missing_value_report.csv
+[2026-05-28 23:21:49] 目标字段：is_canceled，分布：{0: 75166, 1: 44224}
+[2026-05-28 23:21:49] 数据概况报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\data_profile_report.csv
+[2026-05-28 23:21:49] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:21:49] 原始数据规模：119390 行，32 列
+[2026-05-28 23:21:49] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-28 23:21:49] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-28 23:21:49] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-28 23:21:49] 训练集：83447 条，测试集：35763 条
+[2026-05-28 23:21:50] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-28 23:21:50] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-28 23:21:50] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-28 23:21:51] EDA 图表 01-06 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:21:51] 图表保存路径：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:21:51] 开始训练基准模型：LogisticRegression
+[2026-05-28 23:21:52] LogisticRegression 训练完成
+[2026-05-28 23:21:52] 开始训练主模型：LightGBMClassifier
+[2026-05-28 23:21:55] LightGBMClassifier 训练完成
+[2026-05-28 23:21:55] 主模型已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\hotel_cancel_model.pkl
+[2026-05-28 23:21:55] 模型信息已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\model_info.json
+[2026-05-28 23:21:56] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-28 23:21:56] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-28 23:21:56] 分类报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\classification_report.txt
+[2026-05-28 23:21:56] 评估图表 07-10 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:21:56] 基准模型 LogisticRegression：Accuracy=0.8139, AUC=0.9016
+[2026-05-28 23:21:57] 项目总结报告已生成
+[2026-05-28 23:21:58] 商业计划书已生成：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.md
+[2026-05-28 23:21:58] 商业计划书 Word 已导出：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:21:58] 商业计划书 Word：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:21:58] 运行失败：[WinError 32] 另一个程序正在使用此文件，进程无法访问。: 'E:\\OneDrive\\Desktop\\课堂作业·总\\zyf\\酒店订单退订预测模型\\成果汇总\\data_profile_report.csv'
+[2026-05-28 23:33:42] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:33:42] 警告：无法更新 成果汇总/data_profile_report.csv（文件正被其他程序占用，请关闭 Excel/Word 后重新运行或手动复制）
+[2026-05-28 23:33:42] 警告：无法更新 成果汇总/missing_value_report.csv（文件正被其他程序占用，请关闭 Excel/Word 后重新运行或手动复制）
+[2026-05-28 23:33:42] 成果汇总已同步至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\成果汇总（成功 15 个，跳过 2 个（文件占用））
+[2026-05-28 23:34:40] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:34:40] 数据文件已存在，跳过下载：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:34:40] 现有数据规模：119390 行，32 列
+[2026-05-28 23:34:40] 数据检查：119390 行，32 列
+[2026-05-28 23:34:40] 缺失值报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\missing_value_report.csv
+[2026-05-28 23:34:40] 目标字段：is_canceled，分布：{0: 75166, 1: 44224}
+[2026-05-28 23:34:40] 数据概况报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\data_profile_report.csv
+[2026-05-28 23:34:40] 开始预处理，读取：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\raw\hotel_bookings.csv
+[2026-05-28 23:34:40] 原始数据规模：119390 行，32 列
+[2026-05-28 23:34:41] 缺失值处理完成：children 使用 0 填充，country 使用 Unknown 填充，agent 使用 0 填充，company 已删除
+[2026-05-28 23:34:41] 异常样本处理完成：删除入住人数为 0 的记录 180 条
+[2026-05-28 23:34:41] 特征工程完成：total_stays, total_guests, has_children 等 10 项新特征
+[2026-05-28 23:34:41] 训练集：83447 条，测试集：35763 条
+[2026-05-28 23:34:42] 已保存训练集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\train.csv
+[2026-05-28 23:34:42] 已保存测试集：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\data\processed\test.csv
+[2026-05-28 23:34:42] 预处理器已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\preprocessor.pkl
+[2026-05-28 23:34:44] EDA 图表 01-06 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:34:44] 图表保存路径：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:34:44] 开始训练基准模型：LogisticRegression
+[2026-05-28 23:34:45] LogisticRegression 训练完成
+[2026-05-28 23:34:45] 开始训练主模型：LightGBMClassifier
+[2026-05-28 23:34:48] LightGBMClassifier 训练完成
+[2026-05-28 23:34:48] 主模型已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\hotel_cancel_model.pkl
+[2026-05-28 23:34:48] 模型信息已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\models\model_info.json
+[2026-05-28 23:34:48] 评价指标已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\model_metrics.json
+[2026-05-28 23:34:48] 主模型 LightGBMClassifier：Accuracy=0.8725, Precision=0.7997, Recall=0.8754, F1=0.8358, AUC=0.9523
+[2026-05-28 23:34:48] 分类报告已保存：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\classification_report.txt
+[2026-05-28 23:34:49] 评估图表 07-10 已保存至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\figures
+[2026-05-28 23:34:49] 基准模型 LogisticRegression：Accuracy=0.8139, AUC=0.9016
+[2026-05-28 23:34:50] 项目总结报告已生成
+[2026-05-28 23:34:50] 商业计划书已生成：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.md
+[2026-05-28 23:34:50] 商业计划书 Word 已导出：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:34:50] 商业计划书 Word：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx
+[2026-05-28 23:34:50] 成果汇总已同步至：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\成果汇总（成功 17 个）
+[2026-05-28 23:34:51] 单条预测演示：
+预测结果：该订单存在取消风险 | 取消概率：0.9160 | 风险等级：高风险 | 建议措施：建议人工电话回访，并结合房源情况进行超售管控。
+[2026-05-28 23:34:51] 项目全流程执行完成
+[2026-05-28 23:39:27] 项目启动：酒店订单取消预测模型
+[2026-05-28 23:39:28] 商业计划书已生成：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.md
+[2026-05-28 23:39:28] 商业计划书 Word 已导出：E:\OneDrive\Desktop\课堂作业·总\zyf\酒店订单退订预测模型\outputs\reports\business_plan.docx

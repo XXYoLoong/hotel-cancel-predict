@@ -1,0 +1,10 @@
+模型：LightGBMClassifier
+
+              precision    recall  f1-score   support
+
+         未取消       0.92      0.87      0.90     22503
+         已取消       0.80      0.88      0.84     13260
+
+    accuracy                           0.87     35763
+   macro avg       0.86      0.87      0.87     35763
+weighted avg       0.88      0.87      0.87     35763
